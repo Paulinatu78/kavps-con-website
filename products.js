@@ -1,5 +1,5 @@
 /* ==========================================================
-   KAVPS CON — INVENTORY  (edit this file on GitHub to update the shop)
+   KAVPS LTD — INVENTORY  (edit this file on GitHub to update the shop)
    ----------------------------------------------------------
    price : in Leones (SLE, new Leones). Use 0 to show "Request a quote".
    stock : number of items available. Use null for "made to order" (no limit).

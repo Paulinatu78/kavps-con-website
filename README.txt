@@ -1,4 +1,4 @@
-KAVPS CON WEBSITE
+KAVPS LTD WEBSITE
 
 HOW TO UPDATE THE SHOP
 - Open products.js (on GitHub: click the file, then the pencil icon).

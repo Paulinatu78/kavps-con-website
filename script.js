@@ -1,4 +1,4 @@
-/* KAVPS CON site settings */
+/* KAVPS LTD site settings */
 const BUSINESS_WHATSAPP = "23299803229";      // country code + digits only, no + or spaces
 const BUSINESS_PHONE = "+232 99 803 229";
 const CURRENCY = "Le";                        // Leones
@@ -66,9 +66,9 @@ $('checkout-form').addEventListener('submit', e => {
 });
 $('quote-form').addEventListener('submit', e => {
   e.preventDefault(); const d = new FormData(e.target);
-  window.open(waLink(`Hello KAVPS CON, I would like a custom furniture quote.\nName: ${d.get('name')}\nPhone: ${d.get('phone')}\nRequest: ${d.get('details')}`), '_blank', 'noopener');
+  window.open(waLink(`Hello KAVPS LTD, I would like a custom furniture quote.\nName: ${d.get('name')}\nPhone: ${d.get('phone')}\nRequest: ${d.get('details')}`), '_blank', 'noopener');
 });
-$('contact-whatsapp').href = waLink('Hello KAVPS CON, I would like to enquire about your furniture.');
+$('contact-whatsapp').href = waLink('Hello KAVPS LTD, I would like to enquire about your furniture.');
 $('contact-whatsapp').target = '_blank'; $('contact-whatsapp').rel = 'noopener';
 
 /* ---------- Product catalogue ---------- */
